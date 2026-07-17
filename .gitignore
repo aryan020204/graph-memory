@@ -1,0 +1,31 @@
+# Personal mind state -- saved conversations, learned fears, identity/mood.
+# This is instance data, not source, and it's personal. Never commit it.
+brain_state/
+brain_state_*/
+*.corrupt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local Claude Code settings
+.claude/settings.local.json
