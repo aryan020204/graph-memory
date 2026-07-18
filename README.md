@@ -8,7 +8,7 @@ Full design rationale, the neuroscience each piece is grounded in, and a running
 
 The LLM is stateless — a "language cortex" that generates text and forgets everything between calls. This project is the rest of the mind that wraps it: memory that persists and associates, emotion that colors reasoning, values that resist manipulation, and a self that stays continuous across sessions. Nothing here modifies model weights; the brain and the model are separate substrates joined by text (see `brain/workspace.py`).
 
-**Scope, honestly stated:** this is a synthesis of published ideas (associative/Hebbian memory, Global Workspace Theory, reflection, reinforcement/supervised learning splits from computational neuroscience) into one working, tested system — not a novel mechanism or research contribution. What's less common is the strict neuroscience-fidelity discipline and the built-in instrument for catching the system confabulating about its own memory and feelings (`Mind.check_grounding`) — most memory-augmented agents don't measure whether their own self-reports are true.
+**Scope, honestly stated:** this is a synthesis of published ideas (associative/Hebbian memory, Global Workspace Theory, reflection, reinforcement/supervised learning splits from computational neuroscience) into one working, tested system. What's less common is the strict neuroscience-fidelity discipline and the built-in instrument for catching the system confabulating about its own memory and feelings (`Mind.check_grounding`) — most memory-augmented agents don't measure whether their own self-reports are true.
 
 ## Implemented modules
 
